@@ -19,3 +19,5 @@ La maîtrise des couleurs, de la typographie et de l'ergonomie est importante.
 Son travail permet d'améliorer la satisfaction des utilisateurs.
 
 Le concepteur UX/UI joue donc un rôle essentiel dans la création d'un site web réussi.
+
+YESSSSS
